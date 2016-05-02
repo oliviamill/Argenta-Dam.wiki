@@ -43,7 +43,7 @@ Salt Lake City has a conservation goal of reducing per capita water use by 25% f
 
 
 Table 2: Salt Lake City Department of Public Utilities, 2009
- 
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png
 
 Table 3: Salt Lake City Department of Public Utilities, 2009
  
