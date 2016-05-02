@@ -26,7 +26,7 @@ Additional concerns include impacts of global climate change on water supply (SL
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%201.png
 Figure 1: SLC Public Utilities, 2009
 
-Current Water Use
+### Current Water Use
 	The average use per capita in Utah is about 270 gallons per day (gpcd) (Bear West, 1999). The most significant use is outdoor irrigation. In Salt Lake City, 49% of water use goes to lawn watering (Bear West, 1999), or about 132 gpcd. Residential water use is the largest single category, followed by commercial and industrial, institutional, and city accounts (Figure 2). 
 
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%202.png 
@@ -46,28 +46,34 @@ Table 2: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png
 
 Table 3: Salt Lake City Department of Public Utilities, 2009
- 
-	For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure x.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png
+
+For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure x.
  
  
 Figure x: Demand data used in WEAP model.
-Study Area
+
+## Study Area
 To meet future demand, the City plans to develop new wells, additional surface water sources, wastewater reuse, and Utah Lake system water (Salt Lake City Department of Public Utilities, 2009, Bowen, Collins & Associates, 2007). To expand surface water supplies, the City is investigating in development of water treatment facilities to treat water from Mill Creek Canyon or other surface water sources, which are estimated to provide an additional 3,300 ac-ft during dry years and 3,967 ac-ft during average water years (Salt Lake City Department of Public Utilities, 2009). For this project, we investigated methods to improve water supply from Big Cottonwood Creek as it supplies approximately 25% of the municipal water for Salt Lake City (Salt Lake County, 2009).
+
 Big Cottonwood Canyon contains 50 square miles of drainage area (Bear West, 1999). The upper basin creeks of the canyon and two reservoirs (Lake Mary and Twin Lakes) form the headwaters of Big Cottonwood Creek. Big Cottonwood Canyon is a popular recreation area with two ski resorts, cross country skiing facilities, back country skiing and hiking trails, camping and picnicking, and full and part time residencies. The US Forest Service manages a majority of the land in Big Cottonwood Canyon (78%), followed by private parties (20%), Salt Lake City (1%) and Salt Lake County (<1%) (Bear West, 1999). 
+
 The projected average yield (based on historic flow records, available storage, and available treatment capacity) of the Big Cottonwood Water Treatment Plant, located at the base of Big Cottonwood Canyon, is 26,050 ac-ft/year, and in a dry year it is 18,182 ac/ft (Bowen, Collins & Associates, 2007). Big Cottonwood Creek has an annual water yield of 51,238 ac-ft, the highest of the seven major Wasatch Mountain Creeks from City Creek south through Little Cottonwood Creek (Bear West, 1999). 
+
 For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it enters Big Cottonwood Canyon (Site 10168499). Due to the lack of information provided, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure x.
  
 Figure x: Flows in Big Cottonwood Creek used for WEAP model.
 
-Climate Change
-	To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure x below.
+## Climate Change
+To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure x below.
  
 Figure x. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)
 
-Management Alternatives
+## Management Alternatives
 Three management alternatives related to Big Cottonwood Creek were evaluated for reliability of meeting the water demand of Salt Lake City and cost: 1) the proposed Argenta Dam, surface storage tanks, and aquifer storage and recovery.  Alternatives were evaluated based on several metrics: improved reliability and cost. 
 
 Argenta Dam: The Argenta Dam, recommended by the 1928 Water Advisory Board to develop a firm stored water supply for Salt Lake City, was proposed to store 12,000 ac-ft of water (Hooton, 1999). The reservoir would have been located about 11 miles up from the mouth of Big Cottonwood Canyon, and would store water from 26 square miles of watershed ranging from 7,200 to 11,500 ft. At the time, the dam was estimated to cost $2.3 million. The City estimated that the dam would provide water for an additional 80,000 people. The proposed dam would have stood 220 ft above the creek bed and 67 feet below the creek bed. The dam would have been 67 ft thick at the base, 47 ft thick at the creek bed, and 8 ft thick at the top. The resulting reservoir would have stretched 1.5 miles up Big Cottonwood Canyon, causing relocation of the road (Hooton, 1999). 
+
 Ultimately a bond election was held but despite the efforts of the city, the bond was overwhelmingly defeated with claims to the lack of water needed to fill the dam as well as claims of the project being too costly (Hooton, 1999). Because this dam was proposed in 1928, these oppositions may not be the same today with water supply becoming a more imminent threat. The idea of resurrecting the Argenta Dam plan and representing its presence in WEAP is shown in Figure x. 
  
 Figure x. WEAP model of Argenta Dam on Big Cottonwood Creek.
@@ -100,16 +106,16 @@ Table x: Physical data of Little Argenta Dam
  
 Figure x. WEAP model of Conjunctive Use in Big Cottonwood Creek.
 
-Institutional Analysis
-	Salt Lake City Public Utilities has partnerships with surrounding local, state, and federal land and water management agencies. They take a broad perspective in maintaining water quantity and quality. The City considers watershed protection as a significant component of maintaining high water quality. There are also multiple efforts to promote water conservation through education. To increase water supply, the City must balance multiple methods including conservation, and developing new supplies. One opportunity to further promote water conservation could be revising water use rates.
+## Institutional Analysis
+Salt Lake City Public Utilities has partnerships with surrounding local, state, and federal land and water management agencies. They take a broad perspective in maintaining water quantity and quality. The City considers watershed protection as a significant component of maintaining high water quality. There are also multiple efforts to promote water conservation through education. To increase water supply, the City must balance multiple methods including conservation, and developing new supplies. One opportunity to further promote water conservation could be revising water use rates.
 The Argenta Dam may provide additional water for a growing population. However, concerns about environmental degradation, impact on transportation and recreation in Big Cottonwood Canyon, and cost need to be considered. Additionally, expansion of the Big Cottonwood Water Treatment Plan and associated costs may need to be considered. Surface storage tanks may reduce evaporative loss, however, they require a large area to store water, and they can be expensive to purchase and maintain. The geologic conditions in the Salt Lake Valley are conducive to ASR, which would reduce evaporative losses that a reservoir would face. Further, the City already relies on groundwater wells to supply water. However, maintaining groundwater quality in the Salt Lake aquifer may be challenging as the population grows. A balance of these alternatives, or conjunctive use, may be the best option as it provides multiple storage capabilities which may have benefits to one another. An example would be the ability to pump water when no water is available in a storage reservoir.
 
-Model results
+## Model results
 The water supply requirement for Salt Lake City increases over time as the population increases and water use remains constant as shown in Figure 6 (Figure x). As the supply requirement increases, so does the need to improve water supply. The results of analysis of three different management scenarios are presented below. 
  
 Figure x. Supply Requirement over time used in WEAP modeling.
 
-Argenta Dam
+### Argenta Dam
 Reservoir Buffer Coefficient Scenarios:
 
  
@@ -130,7 +136,7 @@ Dam with Warming 3 Degree	50806418
 No Reservoir	90323198
 
 
-Artificial Recharge
+### Artificial Recharge
 Recharge Volume Scenarios:
 Increasing the volume of water artificially recharged reduces the stream flow (Figure x). Greater volumes of water used for artificial recharge leads to greater reductions in stream flow. These reductions can have environmental implications. However, the state of Utah has not set minimum flow requirement for Big Cottonwood Creek, or any other tributaries to the Jordan River (Salt Lake County, 2009). The Stairs Gulch Hydroelectric Project is required, by Article 401 of the Federal Energy Regulatory Commission (FERC) license, to maintain a minimum flow of 4.0 cfs (3,573,937 m3/year) in the bypassed reach of Big Cottonwood Creek. No pumping scenario reduces annual flow that low. 
  
@@ -170,7 +176,7 @@ ASR with Warming 1 Degree	1788402
 ASR with Warming 3 Degrees	29228570
 No ASR	90323198
 
-Conjunctive Use
+### Conjunctive Use
  
  
 Figure x: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.
@@ -194,7 +200,7 @@ Conjunctive Use with Warming 3 Degree	3936262
 
 
 
-Tradeoffs among quantitative metrics and stakeholder objectives,
+## Tradeoffs among quantitative metrics and stakeholder objectives
 The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table x, and costs of a reservoir, surface storage tanks, and ASR is shown in table x.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a reservoir with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
 
 Table x. Comparison of unmet demand and reliability of the best scenarios of each management alternative. 
@@ -213,18 +219,18 @@ Reservoir	2,648
 ASR	316
 
 
-Major findings
+## Major findings
 Salt Lake City has a significant challenge in the future to meet the growing water demand, and to deal with the effects of climate change. However, structural changes, in addition to non-structural changes not addressed in this study, are available to improve water supply. Further, based on this modeling effort, climate change may improve water supply under certain scenarios (1 degree of warming). 
 
 While WEAP has capabilities to model groundwater use, it may not be the ideal software for modeling ASR. There does not seem to be a way to observe storage over time with the scenarios developed. 
 
-Management recommendations
+## Management recommendations
 This study compared three structural management alternatives to improve water supply from, Big Cottonwood Canyon. Based on the reduced unmet demand, improved reliability, and relatively modest cost, we recommend a conjunctive use strategy involving a small reservoir and ASR. This will improve reliability from 33% to 95%, and reduce unmet demand, as from 90 million m3 to 1.3 million m3. The cost increase above ASR alone is worth the improved reliability and reduced unmet demand. This system will respond positively to small temperature increases associated with climate change as well. 
 
 The reservoir should have a buffer capacity of 1, and the ASR system should use 25% of the Big Cottonwood Stream water. This solution reduces the impacts of a larger reservoir on transportation, the environment, and recreation in Big Cottonwood Canyon, while still achieving a greater water supply. Further investigation of the broader impacts is necessary. ASR has the benefit of reduced evaporative loss of water, and requires little infrastructure. As Salt Lake City already relies on groundwater for some of its water supply, ASR could be easily integrated into the current system. 
 
 
-References
+## References
 Bear West, 1999.Salt Lake City Watershed Management Plan. http://www.townofalta.com/pdf/SLC_Watershed_Management_Plan.pdf
 
 Bowen, Collins & Associates, 2007. Salt Lake County Demand and Supply Study. http://utahwater.net/wp-content/uploads/2008/02/1-salt-lake-city-projected-average-2010-production-existing-151172-acre-feet-with-future-source-168994-acre-feet-73760-af-of-preferred-right-in-mwdsl.pdf
