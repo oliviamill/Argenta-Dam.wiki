@@ -27,7 +27,7 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%201.png
 Figure 1: SLC Public Utilities, 2009
 
 ### Current Water Use
-	The average use per capita in Utah is about 270 gallons per day (gpcd) (Bear West, 1999). The most significant use is outdoor irrigation. In Salt Lake City, 49% of water use goes to lawn watering (Bear West, 1999), or about 132 gpcd. Residential water use is the largest single category, followed by commercial and industrial, institutional, and city accounts (Figure 2). 
+The average use per capita in Utah is about 270 gallons per day (gpcd) (Bear West, 1999). The most significant use is outdoor irrigation. In Salt Lake City, 49% of water use goes to lawn watering (Bear West, 1999), or about 132 gpcd. Residential water use is the largest single category, followed by commercial and industrial, institutional, and city accounts (Figure 2). 
 
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%202.png 
 Figure 2: Comparison of water use trends in Salt Lake City. Salt Lake City Department of Public Utilities, 2009
