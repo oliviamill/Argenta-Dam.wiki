@@ -39,7 +39,7 @@ Salt Lake City Department of Public Utilities presents the following water use d
 Table 1: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png
 
-Salt Lake City has a conservation goal of reducing per capita water use by 25% from use in 2000 by 2050. The 2014 Salt Lake City Water Conservation Plan presents demand projections developed for the Major Conveyance Study with and without water conservation efforts (Table 2): 
+Salt Lake City has a conservation goal of reducing per capita water use by 25% from use in 2000 by 2050. The 2014 Salt Lake City Water Conservation Plan presents demand projections developed for the Major Conveyance Study with and without water conservation efforts (Table 2 and 3): 
 
 
 Table 2: Salt Lake City Department of Public Utilities, 2009
@@ -48,10 +48,10 @@ Table 2: Salt Lake City Department of Public Utilities, 2009
 Table 3: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png
 
-For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure x.
+For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure 4.
  
  
-Figure x: Demand data used in WEAP model.
+Figure 4: Demand data used in WEAP model.
 
 ## Study Area
 To meet future demand, the City plans to develop new wells, additional surface water sources, wastewater reuse, and Utah Lake system water (Salt Lake City Department of Public Utilities, 2009, Bowen, Collins & Associates, 2007). To expand surface water supplies, the City is investigating in development of water treatment facilities to treat water from Mill Creek Canyon or other surface water sources, which are estimated to provide an additional 3,300 ac-ft during dry years and 3,967 ac-ft during average water years (Salt Lake City Department of Public Utilities, 2009). For this project, we investigated methods to improve water supply from Big Cottonwood Creek as it supplies approximately 25% of the municipal water for Salt Lake City (Salt Lake County, 2009).
