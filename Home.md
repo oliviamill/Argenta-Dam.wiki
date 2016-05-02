@@ -82,10 +82,10 @@ Ultimately a bond election was held but despite the efforts of the city, the bon
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%206.png
 Figure 6. WEAP model of Argenta Dam on Big Cottonwood Creek.
 
-The dam was modeled by placing a reservoir node on Big Cottonwood Creek. The reservoir data was modeled after the original plans for the Argenta Dam. Due to the lack of physical and operational data for the historic dam, the new dam was modeled to operate similarly to other reservoirs within the area. The physical data of the Argenta Dam built in WEAP can be seen in Table x, where the elevation curve is used to model the evaporation from the surface of the reservoir. The amount of evaporation varies monthly and therefore monthly evaporation rates seen in Table x were used. These values are were taken from the Bureau of Reclamation and are representative of a location similar to Salt Lake City.
+The dam was modeled by placing a reservoir node on Big Cottonwood Creek. The reservoir data was modeled after the original plans for the Argenta Dam. Due to the lack of physical and operational data for the historic dam, the new dam was modeled to operate similarly to other reservoirs within the area. The physical data of the Argenta Dam built in WEAP can be seen in Table x, where the elevation curve is used to model the evaporation from the surface of the reservoir. The amount of evaporation varies monthly and therefore monthly evaporation rates seen in Table 4 were used. These values are were taken from the Bureau of Reclamation and are representative of a location similar to Salt Lake City.
 
-Table x: Physical data of Argenta Dam and evaporation rates for reservoir surface
- 
+Table 4: Physical data of Argenta Dam and evaporation rates for reservoir surface
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%204.png
 
 Like the physical properties of the reservoir, the dam’s operational data were modeled after Little Dell and Mountain Dell Reservoirs which are located near the Argenta Dam site. The operations of a reservoir manage when water is released, stored, spilled and how much space is left for flood prevention. The data used is based on the height of four zones on the dams surface which can be seen in Figure x. The data used for the new reservoir can be found above in Table x. To test different operational scenarios the dam was tested using buffer coefficients ranging from .5 to 1. This is a measure of how fast the water within the buffer zone is depleted to meet demand. A higher coefficient (1) allows the reservoir to empty all water within the buffer zone to meet demands, where a lower coefficient (0.5) limits the amount of water released in order to preserve water within the buffer zone.
 
