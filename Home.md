@@ -178,49 +178,39 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG
 Figure 19. Unmet water demand for different scenarios over the study period.
 
 Table 7. Total unmet demand for different scenarios between October 1984 and September 1991.
-7
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207.JPG
 
 ### Conjunctive Use
  
  
-Figure x: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2020.JPG
+Figure 20: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.
 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG 
+Figure 21: Reliability of conjunctive use.
  
-Figure x: Reliability of conjunctive use.
- 
-Figure x. Effect of temperature increase on reliability with conjunctive use.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG
+Figure 22. Effect of temperature increase on reliability with conjunctive use.
 
- 
-Figure x. Monthly unmet water demand for different scenarios.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2023.JPG 
+Figure 23. Monthly unmet water demand for different scenarios.
 
-Table x. Total unmet demand for different scenarios between October 1984 and September 1991.
-Scenario	Total Unmet Demand (m^3)
-Smaller Reservoir/No Pumping	11147267
-Pumping 25%/No Reservoir	19330279
-Conjunctive Use	1240810
-Conjunctive Use with Warming 1 Degree	1755411
-Conjunctive Use with Warming 3 Degree	3936262
+Table 8. Total unmet demand for different scenarios between October 1984 and September 1991.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%208.JPG
 
 
 
 
 ## Tradeoffs among quantitative metrics and stakeholder objectives
-The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table x, and costs of a reservoir, surface storage tanks, and ASR is shown in table x.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a reservoir with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
+The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table 9, and costs of a reservoir, surface storage tanks, and ASR is shown in table 10.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a reservoir with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
 
-Table x. Comparison of unmet demand and reliability of the best scenarios of each management alternative. 
-Scenario	Unmet Demand (1985-1991)	Reliability
-	m^3	%
-No structural solution	90323198	33
-Reservoir with buffer coefficient of 1	44096799	64
-ASR with 25% of streamflow to groundwater	22074493	71
-Conjunctive Use (buffer coefficient = 1 and 25% of streamflow to groundwater)	1240810	95
+Table 9. Comparison of unmet demand and reliability of the best scenarios of each management alternative. 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%209.JPG
 
 
 
-Table x. Cost comparison of a reservoir, above ground storage tanks, and aquifer recharge. 
-Scenario	Cost ($/acre-ft)
-Reservoir	2,648
-ASR	316
+Table 10. Cost comparison of a reservoir, above ground storage tanks, and aquifer recharge. 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%2010.JPG
 
 
 ## Major findings
