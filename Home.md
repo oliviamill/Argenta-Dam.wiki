@@ -37,7 +37,7 @@ Salt Lake City Department of Public Utilities presents the following water use d
 
 
 Table 1: Salt Lake City Department of Public Utilities, 2009
- 
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png
 
 Salt Lake City has a conservation goal of reducing per capita water use by 25% from use in 2000 by 2050. The 2014 Salt Lake City Water Conservation Plan presents demand projections developed for the Major Conveyance Study with and without water conservation efforts (Table 2): 
 
