@@ -89,7 +89,7 @@ Like the physical properties of the reservoir, the dam’s operational data were
  
 Figure x. Operational data used in reservoir construction.
 
-### Surface Storage Tanks:
+### Surface Storage Tanks
 Surface water storage tanks were considered as a means to increase the capacity of the Salt Lake County water distribution system as an alternative to the traditional means of reservoir storage as with Argenta in Big Cottonwood Creek Canyon.  Tanks are commonly used within water distribution systems to provide a consistent delivery of water for the fluctuating of a daily demand.  Although untreated water can be stored in surface water tanks they are more suitable for treated water storage that is connected directly to the distribution system after the treatment plant.  One of the primary considerations of water tank storage is to meet the demand for disaster or fire protection.  Water storage at the volume of the Argenta Reservoir would not be feasible with storage tanks to provide a level of reliability during seasonal low creek flow periods.  As a result of the cost of the estimated 782 tanks 200 feet in diameter and the required real estate surface water tanks were dismissed as a potential proposal. 
 
 ### Aquifer storage and recovery (ASR)
