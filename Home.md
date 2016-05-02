@@ -98,21 +98,22 @@ Surface water storage tanks were considered as a means to increase the capacity 
 ### Aquifer storage and recovery (ASR)
 ASR is a water storage technique that involves increasing the volume of water entering a groundwater reservoir through a variety of methods including injection wells, canals, or sprinkler systems, and later extracting stored water for use. Benefits of ASR include minimal land use and reduced evaporative water loss. The Salt Lake valley is an appropriate site for ASR due to its supply of high quality surface water from the Wasatch Mountains, permeable aquifer containing high quality water, and existing infrastructure for groundwater extraction and use. The major additional infrastructure necessary include a conveyance system to deliver water from Big Cottonwood Creek to an injection well.  Uncertainties associated with ASR include the effects of injecting large volumes of water subsurface, particularly adjacent to the Wasatch Fault, recovery efficiency of additional water, and environmental effects of reduced stream flow. 
 
-ASR was represented in WEAP as shown in Figure x. Artificial groundwater recharge was modeled by adding a groundwater node and a transmission link to the demand site and changing the groundwater outflow from Big Cottonwood Creek (5-25%). All of the groundwater was available for extraction at any time (no storage occurred).  First, the effects of different recharge volumes on stream flow, water supply, and reliability were compared. The effects of reduced stream flows due to increased temperatures (1 and 3⁰C) were observed on the best scenario (25% of stream flow to groundwater). 
+ASR was represented in WEAP as shown in Figure 8. Artificial groundwater recharge was modeled by adding a groundwater node and a transmission link to the demand site and changing the groundwater outflow from Big Cottonwood Creek (5-25%). All of the groundwater was available for extraction at any time (no storage occurred).  First, the effects of different recharge volumes on stream flow, water supply, and reliability were compared. The effects of reduced stream flows due to increased temperatures (1 and 3⁰C) were observed on the best scenario (25% of stream flow to groundwater). 
 
 
 
- 
-Figure x. WEAP model of ASR of Big Cottonwood Creek water.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%208.JPG 
+Figure 8. WEAP model of ASR of Big Cottonwood Creek water.
 
 
 ### Conjunctive Use 
-Conjunctive use is the coordinated management of both surface and groundwater resources in order to produce a greater yield than the sum of the separate components (Coe, 1989). In this particular application the combined use of both aquifer storage recharge and surface water storage were modeled in order to increase the yield, reliability of supply and general efficiency of the system. By combining the these two management alternatives, we determined that a smaller reservoir could be built in place of the original Argents Dam, which would reduce costs, lessen the environmental impacts and drop evaporation losses. It was determined that for this model, a reservoir approximately half the size of the original Argenta Dam would be used and named Little Argenta Dam. The physical and operational data as well as the WEAP schematic can be seen below in Table x and Figure x, respectively. Because of the scenario tests done on both the reservoir and ASR separately, a buffer coefficient of 1 and 25% streamflow to groundwater were used for the analysis.
+Conjunctive use is the coordinated management of both surface and groundwater resources in order to produce a greater yield than the sum of the separate components (Coe, 1989). In this particular application the combined use of both aquifer storage recharge and surface water storage were modeled in order to increase the yield, reliability of supply and general efficiency of the system. By combining the these two management alternatives, we determined that a smaller reservoir could be built in place of the original Argents Dam, which would reduce costs, lessen the environmental impacts and drop evaporation losses. It was determined that for this model, a reservoir approximately half the size of the original Argenta Dam would be used and named Little Argenta Dam. The physical and operational data as well as the WEAP schematic can be seen below in Table 5 and Figure 9, respectively. Because of the scenario tests done on both the reservoir and ASR separately, a buffer coefficient of 1 and 25% streamflow to groundwater were used for the analysis.
 
-Table x: Physical data of Little Argenta Dam
+Table 5: Physical data of Little Argenta Dam
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png
  
- 
-Figure x. WEAP model of Conjunctive Use in Big Cottonwood Creek.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%209.png
+Figure 9. WEAP model of Conjunctive Use in Big Cottonwood Creek.
 
 ## Institutional Analysis
 Salt Lake City Public Utilities has partnerships with surrounding local, state, and federal land and water management agencies. They take a broad perspective in maintaining water quantity and quality. The City considers watershed protection as a significant component of maintaining high water quality. There are also multiple efforts to promote water conservation through education. To increase water supply, the City must balance multiple methods including conservation, and developing new supplies. One opportunity to further promote water conservation could be revising water use rates.
