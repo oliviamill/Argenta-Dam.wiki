@@ -120,70 +120,65 @@ Salt Lake City Public Utilities has partnerships with surrounding local, state, 
 The Argenta Dam may provide additional water for a growing population. However, concerns about environmental degradation, impact on transportation and recreation in Big Cottonwood Canyon, and cost need to be considered. Additionally, expansion of the Big Cottonwood Water Treatment Plan and associated costs may need to be considered. Surface storage tanks may reduce evaporative loss, however, they require a large area to store water, and they can be expensive to purchase and maintain. The geologic conditions in the Salt Lake Valley are conducive to ASR, which would reduce evaporative losses that a reservoir would face. Further, the City already relies on groundwater wells to supply water. However, maintaining groundwater quality in the Salt Lake aquifer may be challenging as the population grows. A balance of these alternatives, or conjunctive use, may be the best option as it provides multiple storage capabilities which may have benefits to one another. An example would be the ability to pump water when no water is available in a storage reservoir.
 
 ## Model results
-The water supply requirement for Salt Lake City increases over time as the population increases and water use remains constant as shown in Figure 6 (Figure x). As the supply requirement increases, so does the need to improve water supply. The results of analysis of three different management scenarios are presented below. 
+The water supply requirement for Salt Lake City increases over time as the population increases and water use remains constant as shown in Figure 10. As the supply requirement increases, so does the need to improve water supply. The results of analysis of three different management scenarios are presented below. 
  
-Figure x. Supply Requirement over time used in WEAP modeling.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2010.JPG
+Figure 10. Supply Requirement over time used in WEAP modeling.
 
 ### Argenta Dam
 Reservoir Buffer Coefficient Scenarios:
 
  
- 
-Figure x. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios. 
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2011.JPG
+Figure 11. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios. 
 
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2012.JPG
+Figure 12. Reliability of different reservoir release scenarios.
  
-Figure x. Reliability of different reservoir release scenarios.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2013.JPG
+Figure 13. Effect of temperature increase on reliability (Reference refers to reservoir operating with a buffer coefficient of 1).
  
-Figure x. Effect of temperature increase on reliability (Reference refers to reservoir operating with a buffer coefficient of 1).
- 
-Figure x. Annual unmet water demand for different climate scenarios.
-Table x. Total unmet demand for different scenarios between October 1984 and September 1991.
-Scenario	Total Unmet Demand (m^3)
-Argenta Dam	44096799
-Dam with Warming 1 Degree	46242125
-Dam with Warming 3 Degree	50806418
-No Reservoir	90323198
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2014.JPG
+Figure 14. Annual unmet water demand for different climate scenarios.
+
+Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG
 
 
 ### Artificial Recharge
 Recharge Volume Scenarios:
-Increasing the volume of water artificially recharged reduces the stream flow (Figure x). Greater volumes of water used for artificial recharge leads to greater reductions in stream flow. These reductions can have environmental implications. However, the state of Utah has not set minimum flow requirement for Big Cottonwood Creek, or any other tributaries to the Jordan River (Salt Lake County, 2009). The Stairs Gulch Hydroelectric Project is required, by Article 401 of the Federal Energy Regulatory Commission (FERC) license, to maintain a minimum flow of 4.0 cfs (3,573,937 m3/year) in the bypassed reach of Big Cottonwood Creek. No pumping scenario reduces annual flow that low. 
+Increasing the volume of water artificially recharged reduces the stream flow (Figure 15). Greater volumes of water used for artificial recharge leads to greater reductions in stream flow. These reductions can have environmental implications. However, the state of Utah has not set minimum flow requirement for Big Cottonwood Creek, or any other tributaries to the Jordan River (Salt Lake County, 2009). The Stairs Gulch Hydroelectric Project is required, by Article 401 of the Federal Energy Regulatory Commission (FERC) license, to maintain a minimum flow of 4.0 cfs (3,573,937 m3/year) in the bypassed reach of Big Cottonwood Creek. No pumping scenario reduces annual flow that low. 
  
-Figure x. Comparison of stream flow with different volumes of water used for artificial recharge.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2015.JPG
+Figure 15. Comparison of stream flow with different volumes of water used for artificial recharge.
 
-Increasing recharge volume reduces unmet demand on an annual and monthly basis (Figure x). The monthly unmet demand is lowest in the summer months because water has been taken from wetter parts of the year and saved for use during the dry summer periods. 
+Increasing recharge volume reduces unmet demand on an annual and monthly basis (Figure 16). The monthly unmet demand is lowest in the summer months because water has been taken from wetter parts of the year and saved for use during the dry summer periods. 
 
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2016_2.JPG
+Figure 16: Unmet demand on an annual (a) and monthly (b) basis for different artificial recharge scenarios.
 
- 
+Artificial recharge improves the reliability of the water supply to Salt Lake City (Figure 17). Larger volumes of water artificially recharged have greater reliability. 
 
- 
-Figure x: Unmet demand on an annual (a) and monthly (b) basis for different artificial recharge scenarios.
-
-Artificial recharge improves the reliability of the water supply to Salt Lake City (Figure x). Larger volumes of water artificially recharged have greater reliability. 
-
- 
-Figure x: Reliability of different ASR scenarios.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2017.JPG
+Figure 17: Reliability of different ASR scenarios.
 
 To meet water demand best, 25% of the stream flow should be artificially recharged for use in drier periods. This scenario reduces unmet demand the most on an annual and monthly basis, improves reliability the most, and does not reduce flows to the FERC limit determined for the Stairs Gulch Hydroelectric Project. 
 
 Climate Change Scenarios:
-The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario (25% of stream flow used for ASR)). Warming of 1 degree improved reliability relative to no temperature increase with and without ASR. Warming of 3 degrees decreases reliability relative to constant temperature and 1 degree of warming, but increases reliability relative to constant temperature and no ASR. The increase in reliability may be due to reduced water during drier periods, which are mediated by increased groundwater use. 
- 
-Figure x. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
+The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario, shown in Figure 18 (25% of stream flow used for ASR). Warming of 1 degree improved reliability relative to no temperature increase with and without ASR. Warming of 3 degrees decreases reliability relative to constant temperature and 1 degree of warming, but increases reliability relative to constant temperature and no ASR. The increase in reliability may be due to reduced water during drier periods, which are mediated by increased groundwater use. 
 
-The unmet demand was also affected by temperature changes. The scenario with 1 degree of warming and ASR (25% of stream flow to groundwater) has the lowest unmet demand. The scenario with no ASR has the highest unmet demand (Table x). 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG 
+Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
 
- 
-Figure x. Monthly unmet water demand for different scenarios.
+The unmet demand was also affected by temperature changes. The scenario with 1 degree of warming and ASR (25% of stream flow to groundwater) has the lowest unmet demand. The scenario with no ASR has the highest unmet demand (Table 7). 
 
-Artificial recharge with 1 degree F of warming has the lowest unmet demand, followed by pumping with no temperature increase, then pumping with 3 degrees F warming, then no groundwater pumping, as shown in Table x. 
+Artificial recharge with 1 degree F of warming has the lowest unmet demand, followed by pumping with no temperature increase, then pumping with 3 degrees F warming, then no groundwater pumping, as shown in Figure 19 and Table 7. 
 
-Table x. Total unmet demand for different scenarios between October 1984 and September 1991.
-Scenario	Total Unmet Demand (m^3)
-ASR	22074493
-ASR with Warming 1 Degree	1788402
-ASR with Warming 3 Degrees	29228570
-No ASR	90323198
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG 
+Figure 19. Unmet water demand for different scenarios over the study period.
+
+Table 7. Total unmet demand for different scenarios between October 1984 and September 1991.
+7
 
 ### Conjunctive Use
  
