@@ -48,10 +48,10 @@ Table 2: Salt Lake City Department of Public Utilities, 2009
 Table 3: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png
 
-For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure 4.
+For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure 3.
  
- 
-Figure 4: Demand data used in WEAP model.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png
+Figure 3: Demand data used in WEAP model.
 
 ## Study Area
 To meet future demand, the City plans to develop new wells, additional surface water sources, wastewater reuse, and Utah Lake system water (Salt Lake City Department of Public Utilities, 2009, Bowen, Collins & Associates, 2007). To expand surface water supplies, the City is investigating in development of water treatment facilities to treat water from Mill Creek Canyon or other surface water sources, which are estimated to provide an additional 3,300 ac-ft during dry years and 3,967 ac-ft during average water years (Salt Lake City Department of Public Utilities, 2009). For this project, we investigated methods to improve water supply from Big Cottonwood Creek as it supplies approximately 25% of the municipal water for Salt Lake City (Salt Lake County, 2009).
@@ -60,14 +60,16 @@ Big Cottonwood Canyon contains 50 square miles of drainage area (Bear West, 1999
 
 The projected average yield (based on historic flow records, available storage, and available treatment capacity) of the Big Cottonwood Water Treatment Plant, located at the base of Big Cottonwood Canyon, is 26,050 ac-ft/year, and in a dry year it is 18,182 ac/ft (Bowen, Collins & Associates, 2007). Big Cottonwood Creek has an annual water yield of 51,238 ac-ft, the highest of the seven major Wasatch Mountain Creeks from City Creek south through Little Cottonwood Creek (Bear West, 1999). 
 
-For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it enters Big Cottonwood Canyon (Site 10168499). Due to the lack of information provided, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure x.
+For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it enters Big Cottonwood Canyon (Site 10168499). Due to the lack of information provided, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure 4.
  
-Figure x: Flows in Big Cottonwood Creek used for WEAP model.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG
+Figure 4: Flows in Big Cottonwood Creek used for WEAP model.
 
 ## Climate Change
-To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure x below.
+To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure 5 below.
  
-Figure x. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%205.png
+Figure 5. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)
 
 ## Management Alternatives
 Three management alternatives related to Big Cottonwood Creek were evaluated for reliability of meeting the water demand of Salt Lake City and cost: 1) the proposed Argenta Dam, surface storage tanks, and aquifer storage and recovery.  Alternatives were evaluated based on several metrics: improved reliability and cost. 
@@ -75,9 +77,10 @@ Three management alternatives related to Big Cottonwood Creek were evaluated for
 ### Argenta Dam
 The Argenta Dam, recommended by the 1928 Water Advisory Board to develop a firm stored water supply for Salt Lake City, was proposed to store 12,000 ac-ft of water (Hooton, 1999). The reservoir would have been located about 11 miles up from the mouth of Big Cottonwood Canyon, and would store water from 26 square miles of watershed ranging from 7,200 to 11,500 ft. At the time, the dam was estimated to cost $2.3 million. The City estimated that the dam would provide water for an additional 80,000 people. The proposed dam would have stood 220 ft above the creek bed and 67 feet below the creek bed. The dam would have been 67 ft thick at the base, 47 ft thick at the creek bed, and 8 ft thick at the top. The resulting reservoir would have stretched 1.5 miles up Big Cottonwood Canyon, causing relocation of the road (Hooton, 1999). 
 
-Ultimately a bond election was held but despite the efforts of the city, the bond was overwhelmingly defeated with claims to the lack of water needed to fill the dam as well as claims of the project being too costly (Hooton, 1999). Because this dam was proposed in 1928, these oppositions may not be the same today with water supply becoming a more imminent threat. The idea of resurrecting the Argenta Dam plan and representing its presence in WEAP is shown in Figure x. 
+Ultimately a bond election was held but despite the efforts of the city, the bond was overwhelmingly defeated with claims to the lack of water needed to fill the dam as well as claims of the project being too costly (Hooton, 1999). Because this dam was proposed in 1928, these oppositions may not be the same today with water supply becoming a more imminent threat. The idea of resurrecting the Argenta Dam plan and representing its presence in WEAP is shown in Figure 6. 
  
-Figure x. WEAP model of Argenta Dam on Big Cottonwood Creek.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%206.png
+Figure 6. WEAP model of Argenta Dam on Big Cottonwood Creek.
 
 The dam was modeled by placing a reservoir node on Big Cottonwood Creek. The reservoir data was modeled after the original plans for the Argenta Dam. Due to the lack of physical and operational data for the historic dam, the new dam was modeled to operate similarly to other reservoirs within the area. The physical data of the Argenta Dam built in WEAP can be seen in Table x, where the elevation curve is used to model the evaporation from the surface of the reservoir. The amount of evaporation varies monthly and therefore monthly evaporation rates seen in Table x were used. These values are were taken from the Bureau of Reclamation and are representative of a location similar to Salt Lake City.
 
