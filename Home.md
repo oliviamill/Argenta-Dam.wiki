@@ -127,19 +127,24 @@ Figure 10. Supply Requirement over time used in WEAP modeling.
 
 ### Argenta Dam
 Reservoir Buffer Coefficient Scenarios:
-
+As mentioned earlier in the report the Big Cottonwood System was analyzed with the installation of the Argenta Dam using WEAP. In order to select the optimal operational vales for the reservoir the system was modeled using five different buffer coefficients. These coefficients are responsible for limiting the amount of water released in the buffer zone to meet demand. The five buffer coefficients that were tested were 1, 0.8, 0.75, 0.6 and 0.5. As seen in the unmet demand results below (Figure 11), it was not immediately clear by the graphs which coefficient provided the best results as each fluctuated monthly and yearly. It was apparent that the addition of the reservoir on Big Cottonwood Creek reduced the unmet demand on the system as can be seen by the “No Reservoir” line being well above all of the dam scenarios in both the average monthly and yearly results.
  
  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2011.JPG
 Figure 11. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios. 
 
+In order to determine the best operational values the site reliability was determined for each coefficient using WEAP and can be seen in Figure 12. By analyzing the reliability it was apparent that both the 1 and 0.8 buffer coefficient provided over 64 percent reliability, well above the reliability of the system without a reservoir which was just over 30 percent.. For the remainder of the reservoir tests a buffer coefficient of 1 was used, meaning all of the water was released from the buffer zone to meet downstream demand, as it created the highest reliability for the system.
  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2012.JPG
 Figure 12. Reliability of different reservoir release scenarios.
  
+Climate Change Scenarios: As mentioned earlier in the report each of the management alternatives were modeled to show the results of climate change. Based on the study conducted by the Mountain Accord, reduced stream flows in Big Cottonwood Creek were calculated based on average increases in the air temperature. With these reduced flows applied to the WEAP model, the Big Cottonwood Creek system with the addition of Argenta Dam produced the following reliability results (Figure 13). With climate change resulting in a 1 degree increase in air temperature the system does not become less reliable but does result in a higher amount of unmet demand as seen in Figure 14. With a 3 degree increase the system drops from 64 percent to 62 percent and results in even more unmet yearly demand. These results can be expected as less flows would most likely result in less reliability of a system to meet water demands. 
+
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2013.JPG
 Figure 13. Effect of temperature increase on reliability (Reference refers to reservoir operating with a buffer coefficient of 1).
  
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2014.JPG
 Figure 14. Annual unmet water demand for different climate scenarios.
+
+Based on these results it can be determined that the addition of the Argenta Dam would both increase the reliability of the system as well as reduce the amount of unmet demand. Table 6 below shows the total unmet demand of the system over this time period. The amounts may be alarmingly high and this may be due to the fact that the system was analyzed with Big Cottonwood Creek being the only source trying to meet the urban water demand for Salt Lake City. This may be ambitious for the demand but the results clearly show that the addition of a reservoir would increase the reliability and reduce unmet demands. This does not take into consideration of the negative impact that the reservoir may have on the land, recreation etc. which will be discussed later.
 
 Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG
