@@ -98,7 +98,7 @@ Surface water storage tanks were considered as a means to increase the capacity 
 ### Aquifer storage and recovery (ASR)
 ASR is a water storage technique that involves increasing the volume of water entering a groundwater reservoir through a variety of methods including injection wells, canals, or sprinkler systems, and later extracting stored water for use. Benefits of ASR include minimal land use and reduced evaporative water loss. The Salt Lake valley is an appropriate site for ASR due to its supply of high quality surface water from the Wasatch Mountains, permeable aquifer containing high quality water, and existing infrastructure for groundwater extraction and use. The major additional infrastructure necessary include a conveyance system to deliver water from Big Cottonwood Creek to an injection well.  Uncertainties associated with ASR include the effects of injecting large volumes of water subsurface, particularly adjacent to the Wasatch Fault, recovery efficiency of additional water, and environmental effects of reduced stream flow. 
 
-ASR was represented in WEAP as shown in Figure 8. Artificial groundwater recharge was modeled by adding a groundwater node and a transmission link to the demand site and changing the groundwater outflow from Big Cottonwood Creek (5-25%). All of the groundwater was available for extraction at any time (no storage occurred).  First, the effects of different recharge volumes on stream flow, water supply, and reliability were compared. The effects of reduced stream flows due to increased temperatures (1 and 3⁰C) were observed on the best scenario (25% of stream flow to groundwater). 
+ASR was represented in WEAP as shown in Figure 8. Artificial groundwater recharge was modeled by adding a groundwater node and a transmission link to the demand site and changing the groundwater outflow from Big Cottonwood Creek (5-25%). All of the groundwater was available for extraction at any time (no storage occurred).  First, the effects of different recharge volumes on stream flow, water supply, and reliability were compared. The effects of reduced stream flows due to increased temperatures (1 and 3⁰F) were observed on the best scenario (25% of stream flow to groundwater). 
 
 
 
@@ -170,14 +170,12 @@ Figure 17: Reliability of different ASR scenarios.
 To meet water demand best, 25% of the stream flow should be artificially recharged for use in drier periods. This scenario reduces unmet demand the most on an annual and monthly basis, improves reliability the most, and does not reduce flows to the FERC limit determined for the Stairs Gulch Hydroelectric Project. 
 
 Climate Change Scenarios:
-The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario, shown in Figure 18 (25% of stream flow used for ASR). Warming of 1 degree improved reliability relative to no temperature increase with and without ASR. Warming of 3 degrees decreases reliability relative to constant temperature and 1 degree of warming, but increases reliability relative to constant temperature and no ASR. The increase in reliability may be due to reduced water during drier periods, which are mediated by increased groundwater use. 
+The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario, shown in Figure 18 (25% of stream flow used for ASR). Similar to the reservoir results, the results of air temperature warming of 1 degree and 3 degrees slightly decreases reliability of the system.
 
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG 
 Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
 
-The unmet demand was also affected by temperature changes. The scenario with 1 degree of warming and ASR (25% of stream flow to groundwater) has the lowest unmet demand. The scenario with no ASR has the highest unmet demand (Table 7). 
-
-Artificial recharge with 1 degree F of warming has the lowest unmet demand, followed by pumping with no temperature increase, then pumping with 3 degrees F warming, then no groundwater pumping, as shown in Figure 19 and Table 7. 
+Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7). 
 
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG 
 Figure 19. Unmet water demand for different scenarios over the study period.
@@ -196,6 +194,7 @@ Beyond looking at the unmet demands the conjunctive use of the smaller Agenta Da
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG 
 Figure 21: Reliability of conjunctive use.
 
+Climate Change Scenarios:
 Like both of the separate storage alternatives before it, conjunctive use was analyzed based on the effects of climate change. Just as the results of the previous scenarios, the system saw a slight decrease in both the 1 and 3 degree warming, with additional unmet demands due to these reduced flows (Figures 22 & 23).
 
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG
