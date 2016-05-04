@@ -39,21 +39,24 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%202.png
 Data on stakeholder water demands in the basin 
 Salt Lake City Department of Public Utilities presents the following water use data and demand projections in the 2009 Water Conservation Master Plan (Table 1): 
 
+![Table 1: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png)
 
 Table 1: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png
 
 Salt Lake City has a conservation goal of reducing per capita water use by 25% from use in 2000 by 2050. The 2014 Salt Lake City Water Conservation Plan presents demand projections developed for the Major Conveyance Study with and without water conservation efforts (Table 2 and 3): 
 
+![Table 2: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png)
 
 Table 2: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png
 
-Table 3: Salt Lake City Department of Public Utilities, 2009
- https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png
+![Table 3: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png)
 
 For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure 3.
- 
+
+![Figure 3: Demand data used in WEAP model.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png ) 
+
  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png
 Figure 3: Demand data used in WEAP model.
 
@@ -66,8 +69,7 @@ The projected average yield (based on historic flow records, available storage, 
 
 For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it enters Big Cottonwood Canyon (Site 10168499). Due to the lack of information provided, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure 4.
  
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG
-Figure 4: Flows in Big Cottonwood Creek used for WEAP model.
+![Figure 4: Flows in Big Cottonwood Creek used for WEAP model.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG )
 
 ## Climate Change
 To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure 5 below.
