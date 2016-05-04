@@ -224,14 +224,14 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018_b.JPG
 
 Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7). 
 
-![Figure 19. Unmet water demand for different scenarios over the study period.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG  )
+![Figure 19. Unmet water demand for different scenarios over the study period.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019_b.JPG  )
 
 Figure 19. Unmet water demand for different scenarios over the study period.
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019_b.JPG 
 
 Table 7. Total unmet demand for different scenarios between October 1984 and September 1991.
-![Table 7. Total unmet demand for different scenarios between October 1984 and September 1991. ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207.JPG)
-https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207.JPG
+![Table 7. Total unmet demand for different scenarios between October 1984 and September 1991. ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207_b.JPG)
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207_b.JPG
 
 ### Conjunctive Use
 In order to try and improve the yield and reliability, reduce the unmet demand and negative environmental and physical effects of a large reservoir we tested the system by implementing conjunctive use. This was done combining both surface water storage and groundwater recharge with a reservoir half the size of the proposed Argenta Dam (Buffer Coefficient=1) and by taking 25% of the stream flow in Big Cottonwood Creek and using it for aquifer recharge. The WEAP model was run using this conjunctive use as well as each water storage method separately. The results shown below in Figure 21 clearly show the benefit of Conjunctive us as there is a large reduction in yearly and monthly unmet demand. 
