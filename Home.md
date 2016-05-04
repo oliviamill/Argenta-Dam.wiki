@@ -117,20 +117,22 @@ ASR is a water storage technique that involves increasing the volume of water en
 
 ASR was represented in WEAP as shown in Figure 8. Artificial groundwater recharge was modeled by adding a groundwater node and a transmission link to the demand site and changing the groundwater outflow from Big Cottonwood Creek (5-25%). All of the groundwater was available for extraction at any time (no storage occurred).  First, the effects of different recharge volumes on stream flow, water supply, and reliability were compared. The effects of reduced stream flows due to increased temperatures (1 and 3⁰F) were observed on the best scenario (25% of stream flow to groundwater). 
 
+![Figure 8. WEAP model of ASR of Big Cottonwood Creek water.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%208.JPG  )
 
-
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%208.JPG 
 Figure 8. WEAP model of ASR of Big Cottonwood Creek water.
-
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%208.JPG 
 
 ### Conjunctive Use 
 Conjunctive use is the coordinated management of both surface and groundwater resources in order to produce a greater yield than the sum of the separate components (Coe, 1989). In this particular application the combined use of both aquifer storage recharge and surface water storage were modeled in order to increase the yield, reliability of supply and general efficiency of the system. By combining the these two management alternatives, we determined that a smaller reservoir could be built in place of the original Argents Dam, which would reduce costs, lessen the environmental impacts and drop evaporation losses. It was determined that for this model, a reservoir approximately half the size of the original Argenta Dam would be used and named Little Argenta Dam. The physical and operational data as well as the WEAP schematic can be seen below in Table 5 and Figure 9, respectively. Because of the scenario tests done on both the reservoir and ASR separately, a buffer coefficient of 1 and 25% streamflow to groundwater were used for the analysis.
 
 Table 5: Physical data of Little Argenta Dam
+![Table 5: Physical data of Little Argenta Dam ]( https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png)
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png
  
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%209.png
+![Figure 9. WEAP model of Conjunctive Use in Big Cottonwood Creek.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%209.png )
+
 Figure 9. WEAP model of Conjunctive Use in Big Cottonwood Creek.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%209.png
 
 ## Institutional Analysis
 Salt Lake City Public Utilities has partnerships with surrounding local, state, and federal land and water management agencies. They take a broad perspective in maintaining water quantity and quality. The City considers watershed protection as a significant component of maintaining high water quality. There are also multiple efforts to promote water conservation through education. To increase water supply, the City must balance multiple methods including conservation, and developing new supplies. One opportunity to further promote water conservation could be revising water use rates.
@@ -138,91 +140,113 @@ The Argenta Dam may provide additional water for a growing population. However, 
 
 ## Model results
 The water supply requirement for Salt Lake City increases over time as the population increases and water use remains constant as shown in Figure 10. As the supply requirement increases, so does the need to improve water supply. The results of analysis of three different management scenarios are presented below. 
- 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2010.JPG
+
+![Figure 10. Supply Requirement over time used in WEAP modeling.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2010.JPG ) 
 Figure 10. Supply Requirement over time used in WEAP modeling.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2010.JPG
 
 ### Argenta Dam
 Reservoir Buffer Coefficient Scenarios:
 As mentioned earlier in the report the Big Cottonwood System was analyzed with the installation of the Argenta Dam using WEAP. In order to select the optimal operational vales for the reservoir the system was modeled using five different buffer coefficients. These coefficients are responsible for limiting the amount of water released in the buffer zone to meet demand. The five buffer coefficients that were tested were 1, 0.8, 0.75, 0.6 and 0.5. As seen in the unmet demand results below (Figure 11), it was not immediately clear by the graphs which coefficient provided the best results as each fluctuated monthly and yearly. It was apparent that the addition of the reservoir on Big Cottonwood Creek reduced the unmet demand on the system as can be seen by the “No Reservoir” line being well above all of the dam scenarios in both the average monthly and yearly results.
  
+![Figure 11. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios. ]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2011.JPG )
+
+Figure 11. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios.
  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2011.JPG
-Figure 11. Unmet demand on an annual (a) and monthly (b) basis for different reservoir operating scenarios. 
+ 
 
 In order to determine the best operational values the site reliability was determined for each coefficient using WEAP and can be seen in Figure 12. By analyzing the reliability it was apparent that both the 1 and 0.8 buffer coefficient provided over 64 percent reliability, well above the reliability of the system without a reservoir which was just over 30 percent.. For the remainder of the reservoir tests a buffer coefficient of 1 was used, meaning all of the water was released from the buffer zone to meet downstream demand, as it created the highest reliability for the system.
- https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2012.JPG
+![Figure 12. Reliability of different reservoir release scenarios.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2012.JPG )
 Figure 12. Reliability of different reservoir release scenarios.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2012.JPG
+
  
 Climate Change Scenarios: As mentioned earlier in the report each of the management alternatives were modeled to show the results of climate change. Based on the study conducted by the Mountain Accord, reduced stream flows in Big Cottonwood Creek were calculated based on average increases in the air temperature. With these reduced flows applied to the WEAP model, the Big Cottonwood Creek system with the addition of Argenta Dam produced the following reliability results (Figure 13). With climate change resulting in a 1 degree increase in air temperature the system does not become less reliable but does result in a higher amount of unmet demand as seen in Figure 14. With a 3 degree increase the system drops from 64 percent to 62 percent and results in even more unmet yearly demand. These results can be expected as less flows would most likely result in less reliability of a system to meet water demands. 
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2013.JPG
+![Figure 13. Effect of temperature increase on reliability (Reference refers to reservoir operating with a buffer coefficient of 1).](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2013.JPG )
 Figure 13. Effect of temperature increase on reliability (Reference refers to reservoir operating with a buffer coefficient of 1).
- 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2014.JPG
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2013.JPG
+
+![Figure 14. Annual unmet water demand for different climate scenarios.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2014.JPG ) 
 Figure 14. Annual unmet water demand for different climate scenarios.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2014.JPG
 
 Based on these results it can be determined that the addition of the Argenta Dam would both increase the reliability of the system as well as reduce the amount of unmet demand. Table 6 below shows the total unmet demand of the system over this time period. The amounts may be alarmingly high and this may be due to the fact that the system was analyzed with Big Cottonwood Creek being the only source trying to meet the urban water demand for Salt Lake City. This may be ambitious for the demand but the results clearly show that the addition of a reservoir would increase the reliability and reduce unmet demands. This does not take into consideration of the negative impact that the reservoir may have on the land, recreation etc. which will be discussed later.
 
 Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.
+![Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG)
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG
 
 
 ### Artificial Recharge
 Recharge Volume Scenarios:
 Increasing the volume of water artificially recharged reduces the stream flow (Figure 15). Greater volumes of water used for artificial recharge leads to greater reductions in stream flow. These reductions can have environmental implications. However, the state of Utah has not set minimum flow requirement for Big Cottonwood Creek, or any other tributaries to the Jordan River (Salt Lake County, 2009). The Stairs Gulch Hydroelectric Project is required, by Article 401 of the Federal Energy Regulatory Commission (FERC) license, to maintain a minimum flow of 4.0 cfs (3,573,937 m3/year) in the bypassed reach of Big Cottonwood Creek. No pumping scenario reduces annual flow that low. 
- 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2015.JPG
+
+![Figure 15. Comparison of stream flow with different volumes of water used for artificial recharge.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2015.JPG ) 
 Figure 15. Comparison of stream flow with different volumes of water used for artificial recharge.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2015.JPG
 
 Increasing recharge volume reduces unmet demand on an annual and monthly basis (Figure 16). The monthly unmet demand is lowest in the summer months because water has been taken from wetter parts of the year and saved for use during the dry summer periods. 
 
- https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2016_2.JPG
+![Figure 16: Unmet demand on an annual (a) and monthly (b) basis for different artificial recharge scenarios.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2016_2.JPG )
 Figure 16: Unmet demand on an annual (a) and monthly (b) basis for different artificial recharge scenarios.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2016_2.JPG
+
 
 Artificial recharge improves the reliability of the water supply to Salt Lake City (Figure 17). Larger volumes of water artificially recharged have greater reliability. 
 
- https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2017.JPG
+![Figure 17: Reliability of different ASR scenarios.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2017.JPG )
 Figure 17: Reliability of different ASR scenarios.
+ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2017.JPG
+
 
 To meet water demand best, 25% of the stream flow should be artificially recharged for use in drier periods. This scenario reduces unmet demand the most on an annual and monthly basis, improves reliability the most, and does not reduce flows to the FERC limit determined for the Stairs Gulch Hydroelectric Project. 
 
 Climate Change Scenarios:
 The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario, shown in Figure 18 (25% of stream flow used for ASR). Similar to the reservoir results, the results of air temperature warming of 1 degree and 3 degrees slightly decreases reliability of the system.
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG 
+![Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG  )
 Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG 
 
 Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7). 
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG 
+![Figure 19. Unmet water demand for different scenarios over the study period.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG  )
 Figure 19. Unmet water demand for different scenarios over the study period.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019.JPG 
 
 Table 7. Total unmet demand for different scenarios between October 1984 and September 1991.
+![Table 7. Total unmet demand for different scenarios between October 1984 and September 1991. ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207.JPG)
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%207.JPG
 
 ### Conjunctive Use
 In order to try and improve the yield and reliability, reduce the unmet demand and negative environmental and physical effects of a large reservoir we tested the system by implementing conjunctive use. This was done combining both surface water storage and groundwater recharge with a reservoir half the size of the proposed Argenta Dam (Buffer Coefficient=1) and by taking 25% of the stream flow in Big Cottonwood Creek and using it for aquifer recharge. The WEAP model was run using this conjunctive use as well as each water storage method separately. The results shown below in Figure 21 clearly show the benefit of Conjunctive us as there is a large reduction in yearly and monthly unmet demand. 
  
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2020.JPG
+![Figure 20: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2020.JPG )
 Figure 20: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2020.JPG
 
 Beyond looking at the unmet demands the conjunctive use of the smaller Agenta Dam along with the groundwater recharge increased the systems reliability to 95 percent as seen in Figure 21. This result was quite impressive seeing that the model was set up to meet the entire urban water demand for Salt Lake City, and this creek alone is close to meeting the demand with conjunctive use.
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG 
+![Figure 21: Reliability of conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG  )
 Figure 21: Reliability of conjunctive use.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG 
 
 Climate Change Scenarios:
 Like both of the separate storage alternatives before it, conjunctive use was analyzed based on the effects of climate change. Just as the results of the previous scenarios, the system saw a slight decrease in both the 1 and 3 degree warming, with additional unmet demands due to these reduced flows (Figures 22 & 23).
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG
+![Figure 22. Effect of temperature increase on reliability with conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG )
 Figure 22. Effect of temperature increase on reliability with conjunctive use.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2023.JPG 
+![Figure 23. Monthly unmet water demand for different scenarios.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2023.JPG  )
 Figure 23. Monthly unmet water demand for different scenarios.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2023.JPG 
 
 To further the support that conjunctive use provides the best results for the system, Table 8 clearly shows the reduction of unmet demand by using both surface storage as well as groundwater recharge. The total unmet demand over the time period for the system is reduced by more than 10 times compared to using each storage type separately. 
 
 Table 8. Total unmet demand for different scenarios between October 1984 and September 1991.
+![Table 8. Total unmet demand for different scenarios between October 1984 and September 1991. ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%208.JPG)
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%208.JPG
 
 
@@ -232,11 +256,13 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Table%208.JPG
 The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table 9, and costs of a reservoir, surface storage tanks, and ASR is shown in table 10.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a reservoir with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
 
 Table 9. Comparison of unmet demand and reliability of the best scenarios of each management alternative. 
+![Table 9. Comparison of unmet demand and reliability of the best scenarios of each management alternative.  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%209.JPG)
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%209.JPG
 
 
 
 Table 10. Cost comparison of a reservoir, above ground storage tanks, and aquifer recharge. 
+![Table 10. Cost comparison of a reservoir, above ground storage tanks, and aquifer recharge.  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%2010.JPG)
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%2010.JPG
 
 
