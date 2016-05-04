@@ -60,8 +60,9 @@ For this particular study the demand was based off of the urban water demand in 
 
 ![Figure 3: Demand data used in WEAP model.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png ) 
 
- https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png
 Figure 3: Demand data used in WEAP model.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%203.png
+
 
 ## Study Area
 To meet future demand, the City plans to develop new wells, additional surface water sources, wastewater reuse, and Utah Lake system water (Salt Lake City Department of Public Utilities, 2009, Bowen, Collins & Associates, 2007). To expand surface water supplies, the City is investigating in development of water treatment facilities to treat water from Mill Creek Canyon or other surface water sources, which are estimated to provide an additional 3,300 ac-ft during dry years and 3,967 ac-ft during average water years (Salt Lake City Department of Public Utilities, 2009). For this project, we investigated methods to improve water supply from Big Cottonwood Creek as it supplies approximately 25% of the municipal water for Salt Lake City (Salt Lake County, 2009).
@@ -74,11 +75,14 @@ For use in our study, the stream flow values from Big Cottonwood creek were acqu
  
 ![Figure 4: Flows in Big Cottonwood Creek used for WEAP model.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG )
 
+Figure 4: Flows in Big Cottonwood Creek used for WEAP model.
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG
+
 ## Climate Change
 To assess the effects of climate change on our system we used sensitivity values determined by the Mountain Accord that directly relate to decreases in streamflow within Big Cottonwood Creek based on increases in temperature (Mountain Accord, 2014). For this study our group chose to analyze the effects of global warming based on a warming of 1 degree and 3 degrees F and their related decreases in stream flows seen in Figure 5 below.
  
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%205.png
-Figure 5. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)
+![Figure 5. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%205.png)
+Figure 5. Sensitivity as Percentage Change in Flow per Degree Fahrenheit Increase for City Creek, Parleys Creek, Big Cottonwood Creek, and the Four Creeks Combined (Mountain Accord, 2014)  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%205.png
 
 ## Management Alternatives
 Three management alternatives related to Big Cottonwood Creek were evaluated for reliability of meeting the water demand of Salt Lake City and cost: 1) the proposed Argenta Dam, surface storage tanks, and aquifer storage and recovery.  Alternatives were evaluated based on several metrics: improved reliability and cost. 
@@ -87,19 +91,23 @@ Three management alternatives related to Big Cottonwood Creek were evaluated for
 The Argenta Dam, recommended by the 1928 Water Advisory Board to develop a firm stored water supply for Salt Lake City, was proposed to store 12,000 ac-ft of water (Hooton, 1999). The reservoir would have been located about 11 miles up from the mouth of Big Cottonwood Canyon, and would store water from 26 square miles of watershed ranging from 7,200 to 11,500 ft. At the time, the dam was estimated to cost $2.3 million. The City estimated that the dam would provide water for an additional 80,000 people. The proposed dam would have stood 220 ft above the creek bed and 67 feet below the creek bed. The dam would have been 67 ft thick at the base, 47 ft thick at the creek bed, and 8 ft thick at the top. The resulting reservoir would have stretched 1.5 miles up Big Cottonwood Canyon, causing relocation of the road (Hooton, 1999). 
 
 Ultimately a bond election was held but despite the efforts of the city, the bond was overwhelmingly defeated with claims to the lack of water needed to fill the dam as well as claims of the project being too costly (Hooton, 1999). Because this dam was proposed in 1928, these oppositions may not be the same today with water supply becoming a more imminent threat. The idea of resurrecting the Argenta Dam plan and representing its presence in WEAP is shown in Figure 6. 
- 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%206.png
-Figure 6. WEAP model of Argenta Dam on Big Cottonwood Creek.
+
+![Figure 6. WEAP model of Argenta Dam on Big Cottonwood Creek.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%206.png ) 
+
+Figure 6. WEAP model of Argenta Dam on Big Cottonwood Creek. https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%206.png
 
 The dam was modeled by placing a reservoir node on Big Cottonwood Creek. The reservoir data was modeled after the original plans for the Argenta Dam. Due to the lack of physical and operational data for the historic dam, the new dam was modeled to operate similarly to other reservoirs within the area. The physical data of the Argenta Dam built in WEAP can be seen in Table x, where the elevation curve is used to model the evaporation from the surface of the reservoir. The amount of evaporation varies monthly and therefore monthly evaporation rates seen in Table 4 were used. These values are were taken from the Bureau of Reclamation and are representative of a location similar to Salt Lake City.
 
 Table 4: Physical data of Argenta Dam and evaporation rates for reservoir surface
- https://github.com/oliviamill/Argenta-Dam/blob/master/Table%204.png
+![Table 4: Physical data of Argenta Dam and evaporation rates for reservoir surface  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%204.png)
+
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%204.png
 
 Like the physical properties of the reservoir, the dam’s operational data were modeled after Little Dell and Mountain Dell Reservoirs which are located near the Argenta Dam site. The operations of a reservoir manage when water is released, stored, spilled and how much space is left for flood prevention. The data used is based on the height of four zones on the dams surface which can be seen in Figure 7. The data used for the new reservoir can be found above in Table 4. To test different operational scenarios the dam was tested using buffer coefficients ranging from .5 to 1. This is a measure of how fast the water within the buffer zone is depleted to meet demand. A higher coefficient (1) allows the reservoir to empty all water within the buffer zone to meet demands, where a lower coefficient (0.5) limits the amount of water released in order to preserve water within the buffer zone.
 
- https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%207.png
-Figure 7. Operational data used in reservoir construction.
+![Figure 7. Operational data used in reservoir construction.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%207.png )
+
+Figure 7. Operational data used in reservoir construction.  https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%207.png
 
 ### Surface Storage Tanks
 Surface water storage tanks were considered as a means to increase the capacity of the Salt Lake County water distribution system as an alternative to the traditional means of reservoir storage as with Argenta in Big Cottonwood Creek Canyon.  Tanks are commonly used within water distribution systems to provide a consistent delivery of water for the fluctuating of a daily demand.  Although untreated water can be stored in surface water tanks they are more suitable for treated water storage that is connected directly to the distribution system after the treatment plant.  One of the primary considerations of water tank storage is to meet the demand for disaster or fire protection.  Water storage at the volume of the Argenta Reservoir would not be feasible with storage tanks to provide a level of reliability during seasonal low creek flow periods.  As a result of the cost of the estimated 782 tanks 200 feet in diameter and the required real estate surface water tanks were dismissed as a potential proposal. 
