@@ -23,7 +23,7 @@ The City is also concerned with water quality, and maintains a goal of achieving
 
 Additional concerns include impacts of global climate change on water supply (SLC Public Utilities, 2009). The 2014 SLC Water Conservation Master Plan describes one hypothetical climate change scenario, and we plan to expand on this to see how warming may impact stream flow (Figure 1). 
 
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%201.png
+![Figure 1: SLC Public Utilities, 2009](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%201.png)https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%201.png
 Figure 1: SLC Public Utilities, 2009
 
 ### Current Water Use
