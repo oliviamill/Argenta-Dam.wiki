@@ -1,19 +1,3 @@
-Web Page Outline
-a.	current problem(s), 
-b.	stakeholder objectives, 
-c.	stakeholder’s type(s) of water uses, available data on stakeholder water demands in the basin,
-d.	and results of an institutional analysis,
-e.	the proposed management alternative, and
-f.	quantitative metric(s) to be used to evaluate the extent to which a management alternative meets Conjunctive use will balance the effects of environmental/recreational impacts with objectives of water supply/storage
-g.	model results, 
-h.	tradeoffs among quantitative metrics and stakeholder objectives,
-i.	major findings
-j.	management recommendations
-
-Still needs work
-
-The final webpage must include electronic copies of model input data, modeling files, and results so that the reader can replicate the work done. The final webpage must synthesize all the work done on the project for the semester.
-
 # Evaluating Methods to Improve Reliability of Big Cottonwood Creek Water Supply
 
 ## Current Problems and Stakeholder Objectives
