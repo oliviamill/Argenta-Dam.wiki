@@ -39,19 +39,22 @@ https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%202.png
 Data on stakeholder water demands in the basin 
 Salt Lake City Department of Public Utilities presents the following water use data and demand projections in the 2009 Water Conservation Master Plan (Table 1): 
 
+Table 1: Salt Lake City Department of Public Utilities, 2009
 ![Table 1: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png)
 
-Table 1: Salt Lake City Department of Public Utilities, 2009
  https://github.com/oliviamill/Argenta-Dam/blob/master/Table%201.png
 
 Salt Lake City has a conservation goal of reducing per capita water use by 25% from use in 2000 by 2050. The 2014 Salt Lake City Water Conservation Plan presents demand projections developed for the Major Conveyance Study with and without water conservation efforts (Table 2 and 3): 
 
+Table 2: Salt Lake City Department of Public Utilities, 2009
 ![Table 2: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png)
 
-Table 2: Salt Lake City Department of Public Utilities, 2009
- https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%202.png
 
+Table 3: Salt Lake City Department of Public Utilities, 2009
 ![Table 3: Salt Lake City Department of Public Utilities, 2009  ](https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png)
+
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%203.png
 
 For this particular study the demand was based off of the urban water demand in Salt Lake City. In order to quantify this a value, 285,000 people were used in the demand for “Annual Activity Level” along with an ‘Annual Water Use Rate’ of 100 cubic meters for a base year of 1980. In order to project this number into the future and over the years of our analysis, a growth rate of 1.2% was given to the population. These demand numbers can be seen below in Figure 3.
 
