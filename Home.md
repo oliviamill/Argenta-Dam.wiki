@@ -128,7 +128,8 @@ Conjunctive use is the coordinated management of both surface and groundwater re
 Table 5: Physical data of Little Argenta Dam
 
 ![Table 5: Physical data of Little Argenta Dam ]( https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png)
- https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png
+ 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Table%205.png
  
 ![Figure 9. WEAP model of Conjunctive Use in Big Cottonwood Creek.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%209.png )
 
@@ -182,6 +183,7 @@ Based on these results it can be determined that the addition of the Argenta Dam
 Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.
 
 ![Table 6. Total unmet demand for different scenarios between October 1984 and September 1991.]( https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG)
+
 https://github.com/oliviamill/Argenta-Dam/blob/master/Table%206.JPG
 
 
