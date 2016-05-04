@@ -217,10 +217,10 @@ To meet water demand best, 25% of the stream flow should be artificially recharg
 Climate Change Scenarios:
 The effect of reduced stream flow, due to increased temperature, on water supply reliability and unmet demand were assessed for the best ASR scenario, shown in Figure 18 (25% of stream flow used for ASR). Similar to the reservoir results, the results of air temperature warming of 1 degree and 3 degrees slightly decreases reliability of the system.
 
-![Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG  )
+![Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018_b.JPG  )
 
 Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
-https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018.JPG 
+https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2018_b.JPG 
 
 Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7). 
 
