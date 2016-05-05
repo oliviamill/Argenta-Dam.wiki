@@ -55,7 +55,7 @@ Big Cottonwood Canyon contains 50 square miles of drainage area (Bear West, 1999
 
 The projected average yield (based on historic flow records, available storage, and available treatment capacity) of the Big Cottonwood Water Treatment Plant, located at the base of Big Cottonwood Canyon, is 26,050 ac-ft/year, and 18,182 ac/ft during a dry year (Bowen, Collins & Associates, 2007). Big Cottonwood Creek has an annual water yield of 51,238 ac-ft, the highest of the seven major Wasatch Mountain Creeks from City Creek south through Little Cottonwood Creek (Bear West, 1999). 
 
-For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it enters Big Cottonwood Canyon (Site 10168499). Due to the lack of information provided, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure 4.
+For use in our study, the stream flow values from Big Cottonwood creek were acquired from a monitoring site on the creek as it exits Big Cottonwood Canyon and enters the Salt Lake valley (Site 10168499). Due to the lack of data recorded at this site, discharge rates were only available up until 1991, thus our projects data focuses on the time period of 1985 to 1991 (water years). These discharge rates can be seen below in Figure 4.
  
 ![Figure 4: Flows in Big Cottonwood Creek used for WEAP model.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%204.JPG )
 
