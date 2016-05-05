@@ -189,7 +189,7 @@ The effect of reduced stream flow, due to increased temperature, on water supply
 
 Figure 18. Effect of temperature increase on reliability with ASR (25% of stream flow to groundwater).
 
-Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7). 
+Similarly to the reliability, the unmet demand was also affected by temperature changes. Both the 1 degree and 3 degrees of warming and ASR (25% of stream flow to groundwater) resulted in slight decreases in the reliability of the system (Table 7) as well as increases to the amount of unmet demand (Figure 19). 
 
 ![Figure 19. Unmet water demand for different scenarios over the study period.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2019_b.JPG  )
 
@@ -200,20 +200,20 @@ Table 7. Total unmet demand for different scenarios between October 1984 and Sep
 
 
 ### Conjunctive Use
-In order to try and improve the yield and reliability, reduce the unmet demand and negative environmental and physical effects of a large reservoir we tested the system by implementing conjunctive use. This was done combining both surface water storage and groundwater recharge with a reservoir half the size of the proposed Argenta Dam (Buffer Coefficient=1) and by taking 25% of the stream flow in Big Cottonwood Creek and using it for aquifer recharge. The WEAP model was run using this conjunctive use as well as each water storage method separately. The results shown below in Figure 21 clearly show the benefit of Conjunctive us as there is a large reduction in yearly and monthly unmet demand. 
+In order to try and improve the yield and reliability, reduce the unmet demand and negative environmental and physical effects of a large reservoir we tested the system by implementing conjunctive use. This was done by combining both surface water storage and groundwater recharge with a reservoir half the size of the proposed Argenta Dam (Buffer Coefficient=1) and by taking 25% of the stream flow in Big Cottonwood Creek and using it for aquifer recharge. The WEAP model was run using this conjunctive use as well as each water storage method separately. The results shown below in Figure 21 clearly show the benefit of Conjunctive us as there is a large reduction in yearly and monthly unmet demand. 
  
 ![Figure 20: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2020.JPG )
 
 Figure 20: Unmet demand on an annual (a) and monthly (b) basis for conjunctive use.
 
-Beyond looking at the unmet demands the conjunctive use of the smaller Agenta Dam along with the groundwater recharge increased the systems reliability to 95 percent as seen in Figure 21. This result was quite impressive seeing that the model was set up to meet the entire urban water demand for Salt Lake City, and this creek alone is close to meeting the demand with conjunctive use.
+Beyond looking at the unmet demands, the conjunctive use of the smaller Agenta Dam along with the groundwater recharge increased the systems reliability to 95 percent as seen in Figure 21. This result was quite impressive seeing that the model was set up to meet the entire urban water demand for Salt Lake City, and this creek alone is close to meeting the demand with conjunctive use.
 
 ![Figure 21: Reliability of conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2021.JPG  )
 
 Figure 21: Reliability of conjunctive use.
 
 Climate Change Scenarios:
-Like both of the separate storage alternatives before it, conjunctive use was analyzed based on the effects of climate change. Just as the results of the previous scenarios, the system saw a slight decrease in both the 1 and 3 degree warming, with additional unmet demands due to these reduced flows (Figures 22 & 23).
+Like both of the separate storage alternatives before it, conjunctive use was analyzed based considering the effects of climate change. Just as the results of the previous scenarios, the system saw a slight decrease in both the 1 and 3 degree warming, with additional unmet demands due to these reduced flows (Figures 22 & 23).
 
 ![Figure 22. Effect of temperature increase on reliability with conjunctive use.](https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%2022.JPG )
 
@@ -232,7 +232,7 @@ Table 8. Total unmet demand for different scenarios between October 1984 and Sep
 
 
 ## Tradeoffs among quantitative metrics and stakeholder objectives
-The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table 9, and costs of a reservoir, surface storage tanks, and ASR is shown in table 10.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a reservoir with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
+The scenario that reduces unmet demand and improves reliability the most, while keeping costs low is injecting 25% of streamflow to ASR and constructing a small reservoir on Big Cottonwood Creek. However, this is more expensive than using ASR alone as the cost of water from a reservoir is much higher than the cost of water from ASR. A comparison of the best scenarios under current climate is shown in Table 9, and costs of a reservoir, surface storage tanks, and ASR is shown in Table 10.  The next best scenario is diverting 25% of the streamflow to groundwater without a reservoir. This scenario has lower costs than the conjunctive use scenario, although the unmet demand increases by 20,833,683 m3 (over the 6 year period) and reliability decreases by 24%. The third most effective scenario is to build a large reservoir (Argenta Dam) with a buffer coefficient of 1. However, this is a more costly option than ASR alone, and has greater unmet demand and lower reliability. 
 
 Table 9. Comparison of unmet demand and reliability of the best scenarios of each management alternative. 
 
@@ -245,12 +245,14 @@ Table 10. Cost comparison of a reservoir, above ground storage tanks, and aquife
 
 
 ## Major findings
-Salt Lake City has a significant challenge in the future to meet the growing water demand, and to deal with the effects of climate change. However, structural changes, in addition to non-structural changes not addressed in this study, are available to improve water supply. Further, based on this modeling effort, climate change may improve water supply under certain scenarios (1 degree of warming). 
+Salt Lake City has a significant challenge in the future to meet the growing water demand, and to deal with the effects of climate change. However, structural changes, in addition to non-structural changes not addressed in this study, are available to improve water supply.
 
 While WEAP has capabilities to model groundwater use, it may not be the ideal software for modeling ASR. There does not seem to be a way to observe storage over time with the scenarios developed. 
 
+While there was stream flow data available for Big Cottonwood Creek from the USGS gauging site, it was not up to date, meaning the results were based off a time period in the past and could have been improved with current data. Like many high altitude environments it is difficult to model snow melt and its effects on stream flow especially considering the effects of global warming.
+
 ## Management recommendations
-This study compared three structural management alternatives to improve water supply from, Big Cottonwood Canyon. Based on the reduced unmet demand, improved reliability, and relatively modest cost, we recommend a conjunctive use strategy involving a small reservoir and ASR. This will improve reliability from 33% to 95%, and reduce unmet demand, as from 90 million m3 to 1.3 million m3. The cost increase above ASR alone is worth the improved reliability and reduced unmet demand. This system will respond positively to small temperature increases associated with climate change as well. 
+This study compared three structural management alternatives to improve water supply from Big Cottonwood Canyon. Based on the reduced unmet demand, improved reliability, and relatively modest cost, we recommend a conjunctive use strategy involving a small reservoir and ASR. This will improve reliability from 33% to 95%, and reduce unmet demand, as from 90 million m3 to 1.3 million m3. The cost increase above ASR alone is worth the improved reliability and reduced unmet demand. This system will respond positively to small temperature increases associated with climate change as well. 
 
 The reservoir should have a buffer coefficient of 1, and the ASR system should use 25% of the Big Cottonwood Creek Stream water. This solution reduces the impacts of a larger reservoir on transportation, the environment, and recreation in Big Cottonwood Canyon, while still achieving a greater water supply. Further investigation of the broader impacts is necessary. ASR has the benefit of reduced evaporative loss of water, and requires little infrastructure. As Salt Lake City already relies on groundwater for some of its water supply, ASR could be easily integrated into the current system. 
 
