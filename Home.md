@@ -20,7 +20,8 @@ The average use per capita in Utah is about 270 gallons per day (gpcd) (Bear Wes
 Figure 2: Comparison of water use trends in Salt Lake City. Salt Lake City Department of Public Utilities, 2009
 https://github.com/oliviamill/Argenta-Dam/blob/master/Figure%202.png 
 
-Data on stakeholder water demands in the basin 
+Data on stakeholder water demands in the basin
+
 Salt Lake City Department of Public Utilities presents the following water use data and demand projections in the 2009 Water Conservation Master Plan (Table 1): 
 
 Table 1: Salt Lake City Department of Public Utilities, 2009
